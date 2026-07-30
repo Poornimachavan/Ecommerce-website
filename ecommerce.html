@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            background-color: bisque;
+        }
+        .container {
+            display: flex;
+            justify-content: space-between;
+            border: 1px solid black;
+            padding: 20px;
+            background-color:cadetblue;
+            align-items: center;
+            color: white;
+            top: 0;
+            position: sticky;
+        }
+
+        div img {
+            border-radius: 30%;
+            margin-left: 10px;
+        }
+
+        .container ul {
+            display: flex;
+            list-style: none;
+            gap: 20px;
+            font-size: 20px;
+            margin-right: 20px;
+            font-style: oblique;
+        }
+
+        .container ul li:hover {
+            cursor: pointer;
+            color: brown;
+        }
+
+        .container img:hover {
+            transform: scale(1.2);
+
+        }
+
+        #secpar {
+            display: flex;
+            /* justify-content: center; */
+        }
+
+        #Product {
+            /* width: 60vw; */
+            /* height: 90vh; */
+            /* border: 1px solid black; */
+            margin-top: 10px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            /* background-color: antiquewhite; */
+            font-size: 20px;
+            font-family: Georgia, 'Times New Roman', Times, serif;
+        }
+
+        .sec {
+            display: flex;
+            /* justify-content: center; */
+        }
+        #About{
+            /* width: 60vw; */
+            /* height: 60vh; */
+            /* border: 1px solid black; */
+            margin-top: 10px;
+            font-size: 20px;
+            display: flex;
+            justify-content: center;
+            flex-direction: column;
+            /* padding: 10px; */
+            /* background-color: antiquewhite; */
+            font-family: Georgia, 'Times New Roman', Times, serif;
+        }
+        .sec1{
+            display: flex;
+            /* justify-content:center; */
+        }
+        #Contact{
+            width: 60vw;
+            height: 30vh;
+            font-size: 20px;
+
+        }
+        
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <img src="ecommerce.png" alt="logo" height="80px" width="80px">
+        <h1>EcomGenie</h1>
+        <ul>
+            <li><a href="#Product">Product</a></li>
+            <li><a href="#About">About</a></li>
+            <li><a href="#Contact">Contact</a></li>
+            <li><a href="#Footer">Footer</a></li>
+        </ul>
+    </div>
+    <div id="secpar">
+        <section id="Product">
+            <u>
+                <h1>Products</h1>
+            </u>
+            <img src="product.jpg" height="500px" width="500px">
+            <ol>
+                <li>Electronics
+                    <ul>
+                        <li>Smart watch</li>
+                        <li>Wireless Mouse</li>
+                        <li>Bluetooth Speaker</li>
+                    </ul>
+                </li>
+                <li>Fashion
+                    <ul>
+                        <li>Men's Shirts</li>
+                        <li>Women's Jacket</li>
+                        <li>Running Shoes</li>
+                    </ul>
+                </li>
+                <li>Beauty
+                    <ul>
+                        <li>Vitamin Serum</li>
+                        <li>Matte Lipstick</li>
+                        <li>Hair shampoo</li>
+                    </ul>
+                </li>
+            </ol>
+        </section>
+    </div>
+    <div class="sec">
+        <section id="About">
+            <u>
+                <h1>About</h1>
+            </u>
+            Welcome to our E-commerce website!<br>
+
+            At E-commerce,we are dedicated to providing high-quality products at affordable prices.<br>Our E-commerce
+            offers
+            a
+            wide range of products,Including Electronics,Fashion,Beauty and more.<br>
+            Our Mission is to make online shopping simple,secure,and convenient for everyone.<br>We ensure fast
+            delivery,secure
+            payment options and excellent customer serviceto give our customer the best shopping experience.<br>
+           <h4> Why choose us?<br></h4>
+            *High-quality products<br>
+            *Affordable prices<br>
+            *Fast and Reliable delivery<br>
+            *Secure online payments<br>
+            *Friendly customer support
+        </section>
+    </div>
+    <div class="sec1">
+        <section id="Contact">
+            <u><h1>Contact📞</h1></u>
+            Email     :- poornimachavan571@gmail.com<br>
+            Phone No  :- 9110807091<br>
+            Address   :- Haliyal,UK<br>
+            Instagram :- poorvi_chavan
+    <div class="sec2">
+        <section id="Footer">
+            <u><h1>Footer</h1></u>
+            Name:-<input type= "textbox"/><br>
+            Email:-<input type="textbox"/><br>
+            Phone No:-<input type="textbox"/><br>
+            Address:-<input type="textbox"/>
+
+        </section>
+    </div>
+
+            
+
+        </section>
+    </div>
+</body>
+
+</html>
